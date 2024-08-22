@@ -13,3 +13,6 @@ To add a new Vault, go to the plugin settings, click "Add Vault". Select the pat
 
 ## Remove a Vault
 To remove a Vault, go to the plugin settings and click "Remove" next to the Vault you want to remove. This will **NOT** delete the folder or any notes within it. It only removes it from the Structured Tree view.
+
+# Limitations
+Using backlinks (in Obsidian `[[]]`) between different vaults is a bit clunky at the moment. If you try to click a backlink to another vault, it will create a new file with that name in your current vault. This will be improved in the future.
