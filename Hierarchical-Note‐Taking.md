@@ -20,7 +20,7 @@ Main topics are represented by single words or phrases without dots:
 - `Literature`
 - `Mathematics`
 
-### 3. Subtopics
+## 3. Subtopics
 
 Subtopics are created by adding a dot followed by additional text:
 
