@@ -16,7 +16,7 @@ Ideally for this plugin, all your notes should be in one folder. This will make 
 As of now, there are no native way of importing your existing notes and converting them to the Structured format. If you wish, you could try to use the [Dendron Importer](https://wiki.dendron.so/notes/f23a6290-2dec-45dc-b616-c218ee53db6b/) and then add your notes back to Obsidian after. Here you will need to do your own research.
 
 ### Properties
-I would recommend adding a property by the name of `title` to your notes. This is a special property that is used by Structured tree to display a custom title, both in [Lookup](https://github.com/Rudtrack/structured-tree/wiki/Lookup) and in the tree view itself.
+I would recommend adding a text property to your notes that holds the custom title you want to display in [Lookup](https://github.com/Rudtrack/structured-tree/wiki/Lookup) and the [Tree](https://github.com/Rudtrack/structured-tree/wiki/Tree-View). The default is `title`.
 
 See [Special Properties](https://github.com/Rudtrack/structured-tree/wiki/Special-Properties) for more.
 
