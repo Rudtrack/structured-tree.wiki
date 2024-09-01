@@ -1,10 +1,10 @@
-## Introduction
+# Introduction
 
 Hierarchical note-taking using dot notation in file names is a powerful method for organizing and structuring your notes. This system allows for a clear, visual representation of the relationships between different topics and subtopics.
 
-## Basic Concepts
+# Basic Concepts
 
-### 1. Dot Notation
+## 1. Dot Notation
 
 The core of this system is the use of dots (.) in file names to represent hierarchical levels. For example:
 
@@ -12,7 +12,7 @@ The core of this system is the use of dots (.) in file names to represent hierar
 - `Science.Physics`
 - `Science.Physics.Quantum`
 
-### 2. Main Topics
+## 2. Main Topics
 
 Main topics are represented by single words or phrases without dots:
 
@@ -28,7 +28,7 @@ Subtopics are created by adding a dot followed by additional text:
 - `Literature.American`
 - `Mathematics.Calculus`
 
-### 4. Further Subdivisions
+## 4. Further Subdivisions
 
 You can create deeper levels of hierarchy by adding more dots:
 
@@ -36,7 +36,7 @@ You can create deeper levels of hierarchy by adding more dots:
 - `Literature.American.20thCentury`
 - `Mathematics.Calculus.Integral`
 
-## Advantages of This Organizational System
+# Advantages of This Organizational System
 
 1. **Visual Clarity**: The hierarchy is immediately visible in the file structure, making it easy to understand the relationships between topics at a glance.
 
